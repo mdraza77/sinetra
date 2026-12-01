@@ -1,0 +1,29 @@
+// Launch date — change this to your real launch date.
+const target = new Date("2027-02-01T00:00:00").getTime();
+
+const pad = n => String(n).padStart(2, "0");
+const el = id => document.getElementById(id);
+
+function tick() {
+  const left = Math.max(0, target - Date.now());
+  const d = Math.floor(left / 864e5);
+  const h = Math.floor(left / 36e5) % 24;
+  const m = Math.floor(left / 6e4) % 60;
+  const s = Math.floor(left / 1e3) % 60;
+
+  el("days").textContent = pad(d);
+  el("hours").textContent = pad(h);
+  el("mins").textContent = pad(m);
+  el("secs").textContent = pad(s);
+}
+
+tick();
+setInterval(tick, 1000);
+
+el("year").textContent = new Date().getFullYear();
+
+el("notify").addEventListener("submit", e => {
+  e.preventDefault();
+  el("msg").textContent = "You're on the list. We'll be in touch soon!";
+  e.target.reset();
+});

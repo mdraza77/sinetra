@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SINETRA — something beautiful is growing. Coming soon.">
+  <title>SINETRA — Coming Soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <img class="logo" src="image.png" alt="SINETRA" width="360">
+    <p class="eyebrow">Something beautiful is growing</p>
+    <h1>Coming <span>Soon</span></h1>
+    <p class="sub">We're crafting a fresh digital experience.<br>Stay close — SINETRA is almost here.</p>
+
+    <div class="timer" id="timer">
+      <div class="unit"><b id="days">00</b><small>Days</small></div>
+      <div class="unit"><b id="hours">00</b><small>Hours</small></div>
+      <div class="unit"><b id="mins">00</b><small>Minutes</small></div>
+      <div class="unit"><b id="secs">00</b><small>Seconds</small></div>
+    </div>
+
+    <form class="notify" id="notify">
+      <input type="email" id="email" placeholder="Enter your email address" aria-label="Email address" required>
+      <button type="submit">Notify Me</button>
+    </form>
+    <p class="msg" id="msg" role="status"></p>
+
+    <div class="socials">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Email">Email</a>
+    </div>
+  </main>
+
+  <footer>© <span id="year"></span> SINETRA. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
