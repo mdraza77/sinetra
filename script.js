@@ -1,5 +1,5 @@
 // Launch date — change this to your real launch date.
-const target = new Date("2027-02-01T00:00:00").getTime();
+const target = new Date("2026-12-26T00:00:00").getTime();
 
 const pad = n => String(n).padStart(2, "0");
 const el = id => document.getElementById(id);
