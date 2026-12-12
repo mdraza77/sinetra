@@ -3,36 +3,139 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ── Core SEO ───────────────────────────────────────────── -->
+    <title>Sinetra — Coming Soon | Something Beautiful Is Growing</title>
     <meta
       name="description"
-      content="SINETRA — something beautiful is growing. Coming soon."
+      content="Sinetra is a new online store, thoughtfully built for the things you'll love. Something beautiful is growing — join the list for early access and launch updates."
     />
-    <title>Sinetra - Coming Soon</title>
+    <meta
+      name="keywords"
+      content="Sinetra, Sinetra store, online store, coming soon, ecommerce, online shopping, curated essentials, new shop, launch"
+    />
+    <meta name="author" content="Sinetra Store" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="bingbot" content="index, follow" />
+    <link rel="canonical" href="https://sinetra.store/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="./sitemap.xml" />
+    <meta name="theme-color" content="#0b4a22" />
+    <meta name="color-scheme" content="light" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- ── Open Graph (Facebook, WhatsApp, LinkedIn, etc.) ───── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sinetra" />
+    <meta property="og:url" content="https://sinetra.store/" />
+    <meta property="og:title" content="Sinetra — Something Beautiful Is Growing" />
+    <meta
+      property="og:description"
+      content="A new online store is on its way. Thoughtfully built for the things you'll love. Join the list for early access."
+    />
+    <meta property="og:image" content="https://sinetra.store/assets/images/og-image.png" />
+    <meta property="og:image:secure_url" content="https://sinetra.store/assets/images/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sinetra — Something beautiful is growing" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ── Twitter / X card ───────────────────────────────────── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sinetra — Something Beautiful Is Growing" />
+    <meta
+      name="twitter:description"
+      content="A new online store is on its way. Join the list for early access."
+    />
+    <meta name="twitter:image" content="https://sinetra.store/assets/images/og-image.png" />
+    <meta name="twitter:image:alt" content="Sinetra — Something beautiful is growing" />
+
+    <!-- ── Icons & PWA ────────────────────────────────────────── -->
+    <link rel="icon" type="image/png" sizes="512x512" href="./favicon.png" />
+    <link rel="apple-touch-icon" sizes="512x512" href="./favicon.png" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <!-- ── Fonts & styles ─────────────────────────────────────── -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" type="image/png" href="./favicon.png" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- ── Structured data (Schema.org JSON-LD) ──────────────── -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://sinetra.store/#organization",
+            "name": "Sinetra",
+            "alternateName": "Sinetra Store",
+            "url": "https://sinetra.store/",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://sinetra.store/#logo",
+              "url": "https://sinetra.store/assets/images/logo.png",
+              "contentUrl": "https://sinetra.store/assets/images/logo.png",
+              "width": 2106,
+              "height": 434,
+              "caption": "Sinetra"
+            },
+            "image": { "@id": "https://sinetra.store/#logo" },
+            "email": "sinetra.store@gmail.com",
+            "sameAs": [
+              "https://www.instagram.com/sinetra.store",
+              "https://www.facebook.com/share/19sHXmELnD/"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://sinetra.store/#website",
+            "url": "https://sinetra.store/",
+            "name": "Sinetra",
+            "description": "Sinetra is a new online store, thoughtfully built for the things you'll love.",
+            "publisher": { "@id": "https://sinetra.store/#organization" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://sinetra.store/#webpage",
+            "url": "https://sinetra.store/",
+            "name": "Sinetra — Coming Soon | Something Beautiful Is Growing",
+            "description": "Sinetra is a new online store. Join the list for early access and launch updates.",
+            "isPartOf": { "@id": "https://sinetra.store/#website" },
+            "about": { "@id": "https://sinetra.store/#organization" },
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <main class="wrap">
       <img
         class="logo"
         src="./assets/images/logo.png"
-        alt="SINETRA"
-        width="360"
+        alt="Sinetra logo"
+        width="2106"
+        height="434"
+        fetchpriority="high"
       />
       <p class="eyebrow">Something beautiful is growing</p>
       <h1>Coming <span>Soon</span></h1>
       <p class="sub">
-        We're crafting a fresh digital experience.<br />Stay close - Sinetra is
+        We're crafting a fresh digital experience.<br />Stay close — Sinetra is
         almost here.
       </p>
 
-      <div class="timer" id="timer">
+      <div class="timer" id="timer" aria-label="Countdown to launch">
         <div class="unit"><b id="days">00</b><small>Days</small></div>
         <div class="unit"><b id="hours">00</b><small>Hours</small></div>
         <div class="unit"><b id="mins">00</b><small>Minutes</small></div>
@@ -43,18 +146,31 @@
         <input
           type="email"
           id="email"
+          name="email"
           placeholder="Enter your email address"
           aria-label="Email address"
+          autocomplete="email"
+          inputmode="email"
           required
         />
         <button type="submit">Notify Me</button>
       </form>
-      <p class="msg" id="msg" role="status"></p>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
 
       <div class="socials">
-        <a href="https://www.instagram.com/sinetra.store" aria-label="Instagram">Instagram</a>
-        <a href="https://www.facebook.com/share/19sHXmELnD/" aria-label="Facebook">Facebook</a>
-        <a href="mailto:sinetra.store@gmail.com" aria-label="Email">Email</a>
+        <a
+          href="https://www.instagram.com/sinetra.store"
+          aria-label="Sinetra on Instagram"
+          rel="noopener"
+          >Instagram</a
+        >
+        <a
+          href="https://www.facebook.com/share/19sHXmELnD/"
+          aria-label="Sinetra on Facebook"
+          rel="noopener"
+          >Facebook</a
+        >
+        <a href="mailto:sinetra.store@gmail.com" aria-label="Email Sinetra">Email</a>
       </div>
     </main>
 

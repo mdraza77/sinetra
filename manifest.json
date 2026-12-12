@@ -1,0 +1,19 @@
+{
+  "name": "Sinetra — Something Beautiful Is Growing",
+  "short_name": "Sinetra",
+  "description": "A new online store is coming soon. Join the list for early access and launch updates.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4e8",
+  "theme_color": "#0b4a22",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

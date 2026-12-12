@@ -1,0 +1,4 @@
+# Canonicalize every URL variant to https://sinetra.store/
+http://sinetra.store/*   https://sinetra.store/:splat   301!
+http://www.sinetra.store/*   https://sinetra.store/:splat   301!
+https://www.sinetra.store/*   https://sinetra.store/:splat   301!
