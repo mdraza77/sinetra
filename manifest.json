@@ -1,7 +1,7 @@
 {
   "name": "Sinetra — Something Beautiful Is Growing",
   "short_name": "Sinetra",
-  "description": "A new online store is coming soon. Join the list for early access and launch updates.",
+  "description": "A new e-commerce store by AkMal Reja (@poor_graduate). Join the list for early access and launch updates.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
