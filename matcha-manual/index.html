@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Keep the address bar clean: /matcha-manual/ → /matcha-manual -->
+    <script>
+      if (
+        location.pathname === "/matcha-manual/" ||
+        location.pathname === "/matcha-manual/index.html"
+      ) {
+        history.replaceState(
+          null,
+          "",
+          "/matcha-manual" + location.search + location.hash
+        );
+      }
+    </script>
+
+    <title>Matcha Manual — Sinetra</title>
+    <meta
+      name="description"
+      content="The Sinetra matcha manual — everything you need to know in one place."
+    />
+    <link rel="canonical" href="https://sinetra.store/matcha-manual" />
+    <link rel="icon" type="image/png" sizes="512x512" href="../favicon.png" />
+    <link rel="manifest" href="../manifest.json" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <img
+        class="logo"
+        src="../assets/images/logo.png"
+        alt="Sinetra logo"
+        width="2106"
+        height="434"
+      />
+      <p class="eyebrow">Sinetra Guide</p>
+      <h1>Matcha <span>Manual</span></h1>
+      <p class="sub">
+        Your complete guide to matcha. Add your manual content here.
+      </p>
+      <p><a href="../">Back to home</a></p>
+    </main>
+  </body>
+</html>
