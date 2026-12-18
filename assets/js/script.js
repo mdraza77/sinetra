@@ -1,5 +1,9 @@
-// Launch date — change this to your real launch date.
-const target = new Date("2026-12-26T00:00:00").getTime();
+// ============================================================
+// >>> CHANGE THIS LINE to reset the countdown <<<
+// Reset to 30 days from today (2026-12-18 + 30 days = 2027-01-17).
+// To set a new launch, replace the date below with your new date.
+// ============================================================
+const target = new Date("2027-01-17T00:00:00").getTime();
 
 const pad = n => String(n).padStart(2, "0");
 const el = id => document.getElementById(id);
